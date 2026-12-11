@@ -39,6 +39,7 @@
 
   --confirmed: #93b3e0;
   --implemented: #86b979;
+  --livecoast: var(--implemented);
   --live0629c: var(--implemented);
   --live0629: var(--implemented);
   --live0628: var(--implemented);
@@ -743,6 +744,7 @@ h3 { font-family: var(--font-body); font-weight: 700; }
   background: currentColor;
 }
 .badge--confirmed { color: var(--confirmed); background: color-mix(in srgb, var(--confirmed) 14%, transparent); border-color: color-mix(in srgb, var(--confirmed) 35%, transparent); }
+.badge--livecoast { color: var(--livecoast); background: color-mix(in srgb, var(--livecoast) 14%, transparent); border-color: color-mix(in srgb, var(--livecoast) 35%, transparent); }
 .badge--live0629c { color: var(--live0629c); background: color-mix(in srgb, var(--live0629c) 14%, transparent); border-color: color-mix(in srgb, var(--live0629c) 35%, transparent); }
 .badge--live0629 { color: var(--live0629); background: color-mix(in srgb, var(--live0629) 14%, transparent); border-color: color-mix(in srgb, var(--live0629) 35%, transparent); }
 .badge--live0628 { color: var(--live0628); background: color-mix(in srgb, var(--live0628) 14%, transparent); border-color: color-mix(in srgb, var(--live0628) 35%, transparent); }
