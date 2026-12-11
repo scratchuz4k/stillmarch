@@ -518,7 +518,7 @@
           var c = codex.conceptById[cid];
           var b = el('button', { type: 'button', class: 'codex-index__item' + (isRead(cid) ? ' is-lit' : '') }, [
             el('span', { class: 'codex-index__mark', html: isRead(cid) ? '&#9670;' : '&#9671;' }),
-            el('span', { text: c.title }),
+            el('span', { class: 'codex-index__name', text: c.title }),
             statusChip(c)
           ]);
           b.addEventListener('click', function () { goTo('guide/' + cid); });
@@ -1423,8 +1423,6 @@
     if (section.hero) content.appendChild(renderHero(section.hero));
 
     var head = el('div', { class: 'section-head' });
-    var eyebrow = findGroupFor(id);
-    head.appendChild(el('div', { class: 'section-head__eyebrow', text: eyebrow }));
     head.appendChild(el('h1', { text: section.title }));
     if (section.dek) head.appendChild(el('p', { class: 'section-head__dek', text: section.dek }));
     if (section.status) {

@@ -1994,11 +1994,12 @@ body.has-answer .codex-answer-tab { right: var(--reader-w); }
   text-align: left;
   cursor: pointer;
 }
-.codex-index__item:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.codex-index__item:hover { color: var(--ink); }
+.codex-index__item:hover .codex-index__name { text-decoration: underline; text-underline-offset: 3px; }
 .codex-index__item.is-lit { color: var(--ink); }
 .codex-index__mark { flex: none; font-size: 0.72rem; color: var(--ink-faint); }
 .codex-index__item.is-lit .codex-index__mark { color: var(--glow); }
-.codex-index__item .badge { margin-left: auto; }
+.codex-index__item .badge { flex: none; }
 
 /* Toasts */
 .codex-toasts {
