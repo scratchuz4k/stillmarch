@@ -5,29 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Stillmarch</title>
   <meta name="description" content="A living, JSON-driven reference for every system in Stillmarch — combat, houses, economy, sieges, crafting, and the build history behind them." />
-  <link rel="icon" type="image/png" href="assets/stillmarch.png" />
-  <link rel="apple-touch-icon" href="assets/stillmarch.png" />
-  <meta name="theme-color" content="#0f1118" />
+  <link rel="icon" type="image/png" href="assets/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#15120f" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div class="scrim" id="scrim"></div>
   <div class="app">
-    <header class="topbar">
+    <header class="topbar" id="topbar">
       <button class="hamburger" id="hamburger" aria-label="Open navigation"><span></span></button>
-      <img class="topbar__logo" src="assets/stillmarch.png" alt="" width="26" height="26" />
-      <span class="topbar__title" id="topbarTitle"></span>
+      <a class="topbar__brand home-link" href="#" aria-label="Home">
+        <img class="topbar__logo" src="assets/monogram-68.webp" srcset="assets/monogram-68.webp 2x, assets/monogram-102.webp 3x" alt="" width="30" height="30" />
+      </a>
+      <nav class="topbar__nav" id="topNav" aria-label="Start here"></nav>
+      <div class="topbar__search" id="topSearch">
+        <input class="search" id="search" type="search" placeholder="Search guides and the record&hellip;" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="searchResults" aria-label="Search guides and the record" />
+        <kbd class="topbar__kbd" aria-hidden="true">/</kbd>
+        <div class="search-results" id="searchResults" role="listbox" hidden></div>
+      </div>
+      <button class="topbar__search-btn" id="searchToggle" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/></svg>
+      </button>
     </header>
 
     <nav class="sidebar" id="sidebar">
       <div class="brand">
-        <div class="brand__row">
-          <img class="brand__logo" src="assets/stillmarch.png" alt="" width="40" height="40" />
+        <a class="brand__row home-link" href="#">
+          <img class="brand__logo" src="assets/logo-480.webp" srcset="assets/logo-480.webp 1x, assets/logo-900.webp 2x" alt="" width="240" height="38" />
           <span class="brand__mark" id="brandMark"></span>
-        </div>
+        </a>
         <button class="brand__sub" id="brandSub" type="button"></button>
       </div>
-      <input class="search" id="search" type="search" placeholder="Search systems&hellip;" autocomplete="off" />
       <label class="idea-toggle" for="hideIdeasToggle">
         <input type="checkbox" id="hideIdeasToggle" />
         <span>Hide backlog &amp; ideas</span>
@@ -35,7 +44,7 @@
       <div class="nav-groups" id="navGroups"></div>
       <div class="sidebar__foot">
         <span>data/game-data.json</span>
-        <button class="theme-toggle" id="themeToggle" type="button">&#9789; Dark</button>
+        <button class="theme-toggle" id="themeToggle" type="button">&#9728; Light</button>
       </div>
     </nav>
 
