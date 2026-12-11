@@ -885,7 +885,7 @@
 
   /* ---------------- Boot ---------------- */
 
-  fetch('data/game-data.json')
+  fetch('data/game-data.json', { cache: 'no-cache' })
     .then(function (r) {
       if (!r.ok) throw new Error('Could not load game-data.json (' + r.status + ')');
       return r.json();
