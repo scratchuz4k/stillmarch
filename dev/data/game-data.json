@@ -6,6 +6,7 @@
     "note": "Compiled from Discord DMs (Scratch ↔ Sethan, 20–24 Sept 2026), a Discord chat on settlement planning and walls (Scratch ↔ Sethan), Sethan's official dev update, the demo cheatsheet, patch notes for action.17, action.19, action.20, 0.4.2 (9 Oct), 0.4.3 (10 Oct), 0.5.0, 0.5.1, 0.5.3 (13 Oct), 0.6.0, 0.6.1 (16 Oct), 0.6.5 (19 Oct), 0.6.6 and 0.6.7 (20 Oct), 0.6.8 (21 Oct), 0.6.9 (23 Oct), 0.6.10 (26 Oct), 0.6.11 (27 Oct), 0.6.13 (28 Oct), 0.6.16 (30 Oct), 0.6.17 (26 Nov), the 27 Nov hotfix, 0.6.18 (27 Nov), 0.6.19 and its hotfix (28 Nov), 0.6.20, 0.6.21 and 0.6.22 (29 Nov), 0.6.23, 0.6.24 and 0.6.25 (30 Nov), 0.6.26 and 0.6.27 (2 Dec), 0.6.28 (3 Dec), 0.6.29 (4 Dec) and the 0.6.29c hotfix, the dev team's PvE content list (5 Oct), and the dev team's list of corrections to this record (11 Dec). Pre-alpha; numbers and systems will keep changing — that's what this record is for."
   },
   "updates": [
+    { "date": "2026-12-11", "title": "The next playtest: a new map, resources and combat", "sections": ["world-geography", "getting-started", "dungeons-raids", "economy-banking", "crafting-materials", "combat"], "text": "Announced for the next playtest: the western coast around Portus Occidens with eight regions and unclaimable wild lands, replacing today's map; tier 4 resources tied to single regions and mithril only from the Deep Mine; bandit mines with loot chests; and the new combat." },
     { "date": "2026-12-11", "title": "Corrections from the dev team", "sections": ["overview", "setting-lore", "getting-started", "houses-politics", "economy-banking", "combat", "forgotten", "focus-system", "territory-control", "building-logistics", "crafting-materials", "great-projects-chronicles", "invasion", "wayfarers", "dungeons-raids", "world-geography", "ui-hud", "dev-testing", "community-meta", "roadmap", "patch-notes"], "text": "The Return now comes nearly two hundred years after the Silencing, and nobody knows who raised the Obelisks; prices are a tenth since 0.6.18, and death, blocking, claims, sieges and walls match 0.6.29; kingdoms, Great Projects and the Invasion are marked as plans, bank licensing and frozen accounts as ideas; the Armies page and other games' names are gone; and the 27 Nov patch is labelled 0.6.18, with the 0.6.29c hotfix added." },
     { "date": "2026-12-11", "title": "The new look", "kind": "site", "sections": [], "text": "The site now matches stillmarch.com: a dark night-brown page with an ember accent, the new SM monogram and logo, Berry Rotunda headings and Alegreya Sans text. Dark is the default; the light theme is still one click away in the sidebar." },
     { "date": "2026-12-10", "title": "The Wayfarer's Codex", "kind": "site", "sections": [], "text": "The record is now read through 165 short guides, one per game concept, in 11 realms: each page starts unlit, lighting pages raises its realm's Obelisk and your rank, and every guide links to the full record behind it. The sidebar splits into Guides and Record tabs." },
@@ -231,6 +232,9 @@
             "id": "lands",
             "title": "The lands",
             "concepts": [
+              "western-coast",
+              "portus-occidens",
+              "wild-lands",
               "five-regions",
               "rivers-waters",
               "rocks-heights",
@@ -253,6 +257,7 @@
               "strongholds",
               "abandoned-chapel",
               "bandit-camps",
+              "bandit-mines",
               "drowner-lairs"
             ]
           }
@@ -388,7 +393,8 @@
               "shared-nodes",
               "hunting-skinning",
               "material-tiers",
-              "tier-four"
+              "tier-four",
+              "resources-next"
             ]
           },
           {
@@ -656,7 +662,7 @@
               "the-chronicles",
               "caravans",
               "markets-mounts-taverns",
-              "skill-trees"
+              "new-combat"
             ]
           },
           {
@@ -809,12 +815,14 @@
           "Workshop stations worked by NPCs process raw materials for a small Crown fee.",
           "The private storage chest stands next to the order board. It can be expanded once, to 120 slots, for 50 Marks.",
           "Highmoor has a village glade with a cemetery at its edge. Six footpads hang around each village.",
-          "The safe zone reaches about 130 m from each village's centre (43 m before 0.6.21): there, only players flagged for PvP can be attacked."
+          "The safe zone reaches about 130 m from each village's centre (43 m before 0.6.21): there, only players flagged for PvP can be attacked.",
+          "At the next playtest the three villages go away with the old map, and new characters land at Portus Occidens instead."
         ],
         "status": "live0621",
         "since": "live065",
         "updated": "live0629c",
         "related": [
+          "portus-occidens",
           "crown-orders",
           "private-storage",
           "processing",
@@ -1150,9 +1158,9 @@
       },
       {
         "id": "five-regions",
-        "title": "The five regions",
-        "hook": "Which five regions make up the land you can walk today?",
-        "summary": "The playable slice of Valdris is about 5 km²: Northreach, Heartland, Southmere, Eastwood and Ashvale, each with its own Obelisk.",
+        "title": "The five regions (old map)",
+        "hook": "Which five regions make up the land you can walk until the next playtest?",
+        "summary": "Until the next playtest, the playable slice of Valdris is about 5 km²: Northreach, Heartland, Southmere, Eastwood and Ashvale, each with its own Obelisk. The next playtest replaces it with the western coast.",
         "points": [
           "Heartland lies near the Blight Forest and Ashvale near the Blight Plains; the Blight Hills are in the north.",
           "Four Forgotten strongholds stand in Northreach, Heartland, Eastwood and Southmere.",
@@ -1180,13 +1188,87 @@
         ],
         "status": "live0617",
         "since": "live17",
-        "updated": "live0617",
+        "updated": "live0629c",
         "related": [
+          "western-coast",
           "fog-of-war",
           "blight-biomes",
           "strongholds",
           "world-map",
           "obelisks"
+        ],
+        "record": [
+          "world-geography"
+        ]
+      },
+      {
+        "id": "western-coast",
+        "title": "The western coast",
+        "hook": "Where does the next playtest take place?",
+        "summary": "The next playtest moves to a new map: the western coast of Valdris around the port of Portus Occidens, about 5 by 5 km, with eight regions. The old map goes away completely.",
+        "points": [
+          "Eight regions, each with its Obelisk: Headland, Lagoon, Terraces, Lowvale, Karst Hills, Ironwood, Highmoor and Forge Plateau.",
+          "Highmoor is now the name of a region. On the old map it was a starting village.",
+          "The old map's five regions, three starting villages, strongholds, bandit castles and the Old Mine all go away.",
+          "New characters land at the port of Portus Occidens.",
+          "Around the coast lie wild lands nobody can claim."
+        ],
+        "numbers": [
+          [
+            "Size",
+            "about 5 × 5 km"
+          ],
+          [
+            "Regions",
+            "8, each with an Obelisk"
+          ]
+        ],
+        "status": "confirmed",
+        "related": [
+          "portus-occidens",
+          "wild-lands",
+          "five-regions",
+          "obelisks"
+        ],
+        "record": [
+          "world-geography"
+        ]
+      },
+      {
+        "id": "portus-occidens",
+        "title": "Portus Occidens",
+        "hook": "Where will new characters come ashore?",
+        "summary": "From the next playtest, new characters land at the port of Portus Occidens. The port is neutral ground: the Houses agreed to leave it alone.",
+        "points": [
+          "Its Crown Obelisk can't be claimed.",
+          "Nothing drops when you die there.",
+          "It replaces the three starting villages of the old map."
+        ],
+        "status": "confirmed",
+        "related": [
+          "western-coast",
+          "wayfarer-villages",
+          "death"
+        ],
+        "record": [
+          "world-geography",
+          "getting-started"
+        ]
+      },
+      {
+        "id": "wild-lands",
+        "title": "The wild lands",
+        "hook": "Which land can no House ever claim?",
+        "summary": "Around the western coast lie wild lands nobody can claim: the great forest of Silva Densa Borealis, the Western Marshes, and Montes Ferrei, the biggest mountains of Valdris.",
+        "points": [
+          "Silva Densa Borealis is a great forest.",
+          "The Western Marshes lie along the coast.",
+          "Montes Ferrei are the biggest mountains of Valdris."
+        ],
+        "status": "confirmed",
+        "related": [
+          "western-coast",
+          "fog-of-war"
         ],
         "record": [
           "world-geography"
@@ -1315,19 +1397,21 @@
         "points": [
           "The map opens centred on the current lands, and their edges fade into the fog.",
           "As you zoom out, icons shrink: places fade first, then region crests. With the whole continent in view, only your arrow stays.",
-          "The playable slice today is about 5 km² of it.",
+          "The playable slice today is about 5 km² of it. The next playtest moves to the western coast around Portus Occidens, about 5 by 5 km.",
           "In the world itself, an invisible wall stands 100 m before the terrain ends."
         ],
         "status": "live0613",
         "since": "live0613",
         "related": [
+          "western-coast",
           "world-map",
           "five-regions",
           "rocks-heights"
         ],
         "record": [
           "world-geography"
-        ]
+        ],
+        "updated": "live0629c"
       },
       {
         "id": "the-blight",
@@ -1366,7 +1450,8 @@
           "The Blight Plains lie near Ashvale and yield Blight Fibre.",
           "The Blight Hills lie in the north, patrolled by the Forgotten, and yield Mithral.",
           "Blighted wolves, stags and does roam the Forest and the Plains.",
-          "The political map shows whether a region contains T4 resources."
+          "The political map shows whether a region contains T4 resources.",
+          "At the next playtest each tier 4 material grows in one place only, on the Blight in a region with an Obelisk, under guard. It grows back slowly, a crowd doesn't speed it up, and mithril comes only from the Deep Mine."
         ],
         "numbers": [
           [
@@ -1394,7 +1479,8 @@
         "record": [
           "crafting-materials",
           "world-geography"
-        ]
+        ],
+        "updated": "live0629c"
       },
       {
         "id": "strongholds",
@@ -1406,7 +1492,8 @@
           "Every garrison has 16 Warriors, 6 Veterans, 6 Acolytes and 4 Stalkers, with the Ancient Bone Warden alone in the centre of the throne hall.",
           "Old watchtower sites nearby are growing back into forest.",
           "The Ancient Bone Warden is far tougher since 0.6.19–0.6.20. Its Warden Relic, needed for a Claim Banner, drops 10% of the time.",
-          "Forgotten come back after 10 minutes with the same health every time, however many players are near (0.6.29). Blight wolves, Blight deer and Forgotten patrols roam the Blight outside."
+          "Forgotten come back after 10 minutes with the same health every time, however many players are near (0.6.29). Blight wolves, Blight deer and Forgotten patrols roam the Blight outside.",
+          "The strongholds go away with the old map at the next playtest."
         ],
         "numbers": [
           [
@@ -1433,7 +1520,7 @@
         "tip": "The Forgotten hit hard: bring a group or a healer.",
         "status": "live0629",
         "since": "live20",
-        "updated": "live0629",
+        "updated": "live0629c",
         "related": [
           "forgotten-ranks",
           "bone-warden",
@@ -1455,7 +1542,8 @@
           "The portal is in the passage behind the statue, with a visible swirl. Leaving puts you in the middle of the nave, facing the way out.",
           "There were no monsters or chests inside; it was a place to explore. Since 0.6.18 it's closed.",
           "Only solo players and regular parties could enter. Warbands were refused.",
-          "The big bandit camp stands in front of the chapel, guarded by 6 bandits."
+          "The big bandit camp stands in front of the chapel, guarded by 6 bandits.",
+          "The Old Mine goes away with the old map at the next playtest."
         ],
         "status": "live1127",
         "since": "live042",
@@ -1480,7 +1568,8 @@
           "In a small camp a Brute stands out front, two Cutthroats sit by the fire, an Archer by the carts, and a Brute and an Archer by the tent.",
           "The big camp in front of the Abandoned Chapel has sharpened stakes, torches, weapon racks and 6 guards.",
           "Three bandit castles, in Ashvale, Northreach and Heartland, hold 20 bandits each, including a Bandit Brute Captain, with patrols inside the walls.",
-          "You can hear a camp from a distance, unless its bandits are lying in ambush by the road."
+          "You can hear a camp from a distance, unless its bandits are lying in ambush by the road.",
+          "The bandit castles go away with the old map at the next playtest. On the new map some mines are held by bandits (see Bandit mines & loot chests)."
         ],
         "numbers": [
           [
@@ -1498,8 +1587,9 @@
         ],
         "status": "live0617",
         "since": "live043",
-        "updated": "live0617",
+        "updated": "live0629c",
         "related": [
+          "bandit-mines",
           "bandits",
           "footpads",
           "abandoned-chapel",
@@ -1507,6 +1597,27 @@
         ],
         "record": [
           "world-geography"
+        ]
+      },
+      {
+        "id": "bandit-mines",
+        "title": "Bandit mines & loot chests",
+        "hook": "What's in the chest at the back of a bandit mine?",
+        "summary": "On the new map most ore lies in caves and mines, and some mines are held by bandits. A chest opens when the bandit leader falls.",
+        "points": [
+          "Searching the chest takes a few seconds on your knees. Only one player can search at a time, and moving or getting hit stops it.",
+          "The loot goes straight into the searcher's backpack.",
+          "Valuable items go to a Need / Greed / Pass roll for the group."
+        ],
+        "status": "confirmed",
+        "related": [
+          "bandit-camps",
+          "loot-rolls",
+          "resources-next"
+        ],
+        "record": [
+          "dungeons-raids",
+          "economy-banking"
         ]
       },
       {
@@ -1968,8 +2079,7 @@
           "weapon-levels",
           "sword-shield",
           "staff",
-          "bow",
-          "skill-trees"
+          "bow"
         ],
         "record": [
           "combat"
@@ -2070,7 +2180,8 @@
           "Taunt pulls players too: they walk to you and swing basic attacks for 3 s, with skills, dodge and sprint locked. A second taunt within 15 s lasts 1 s and a third makes them immune. The cooldown is 14 s.",
           "Shield Charge unlocks at level 4 and with your first shield, Shield Quake at 5. The charge runs up to the target, and the damage and stun land on arrival.",
           "The sword's combo runs A1 → A2 → A3, ending in a finisher, with a 120° arc and 2.6 m reach. Since 0.6.26 it hits 50% harder and builds 25% Fervor per hit.",
-          "Iron Vigil slows enemies in its aura by 30%, renewed with every pulse."
+          "Iron Vigil slows enemies in its aura by 30%, renewed with every pulse.",
+          "With the new combat the shield's skills become Shield Bash, Shield Charge and Taunt; Shield Wall and Iron Vigil go."
         ],
         "numbers": [
           [
@@ -2104,8 +2215,9 @@
         ],
         "status": "live0626",
         "since": "live17",
-        "updated": "live0626",
+        "updated": "live0629c",
         "related": [
+          "new-combat",
           "block-guard",
           "combos",
           "tier-unlocks",
@@ -2432,7 +2544,8 @@
           "An empty pool is a guard break: 4 seconds with no blocking and no regeneration (6 s before 0.6.22).",
           "The guard covers only the front (±65°), slows you to 85% (60% before 0.6.26) and locks out skills. Dodging drops it at once.",
           "Sweeps and cones can be blocked. Ground effects such as Rain of Arrows, Ground Slam and Radiance, the Iron Vigil aura, and bleeds can't.",
-          "A blocked hit shows two numbers: the damage you took, and “N Blocked” for what your guard stopped."
+          "A blocked hit shows two numbers: the damage you took, and “N Blocked” for what your guard stopped.",
+          "With the new combat the guard covers your front and uses stamina."
         ],
         "numbers": [
           [
@@ -2463,8 +2576,9 @@
         "tip": "Let the guard down between hits: released, the pool refills, and held untouched it drains only half as fast.",
         "status": "live0626",
         "since": "live17",
-        "updated": "live0626",
+        "updated": "live0629c",
         "related": [
+          "new-combat",
           "dodge",
           "sword-shield",
           "greatsword",
@@ -3079,7 +3193,8 @@
           "Tier 2 workshops process the T4 resources (Mithral, Ancient Wood, Blight Fibre, Beast Hide) and need the region at level 2.",
           "The political map (M) shows whether a region contains T4 resources.",
           "Blight Beasts roam the Blight around the old castle in Southmere. Skin them for Beast Hide, for scout armour, plate gloves and boots, acolyte boots, belts and pouches.",
-          "T4 materials need a tier 3 tool."
+          "T4 materials need a tier 3 tool.",
+          "At the next playtest each tier 4 material grows in one place only, on the Blight in a region with an Obelisk, under guard. It grows back slowly, a crowd doesn't speed it up, and mithril comes only from the Deep Mine."
         ],
         "numbers": [
           [
@@ -3102,6 +3217,7 @@
         "status": "live0627",
         "since": "live17",
         "related": [
+          "resources-next",
           "blight-biomes",
           "the-blight",
           "material-tiers",
@@ -3112,7 +3228,37 @@
           "crafting-materials",
           "world-geography"
         ],
-        "updated": "live0627"
+        "updated": "live0629c"
+      },
+      {
+        "id": "resources-next",
+        "title": "Resources on the western coast",
+        "hook": "Where will the best materials be found on the new map?",
+        "summary": "From the next playtest top-tier resources are tied to regions: each tier 4 material grows in one place only, and mithril comes only from the Deep Mine.",
+        "points": [
+          "Tier 1 and tier 2 materials are easy to find, and tier 3 only in a few places.",
+          "Each tier 4 material grows in one place only: on the Blight, in a region with an Obelisk, under guard. It grows back slowly, and a crowd doesn't speed it up.",
+          "Mithril comes only from the Deep Mine.",
+          "Most ore lies in caves and mines, and some mines are held by bandits.",
+          "Trees give 2 or 3 logs instead of one.",
+          "Flowers for herbs grow on wild meadows, not on the Blight."
+        ],
+        "numbers": [
+          [
+            "Logs per tree",
+            "2 or 3"
+          ]
+        ],
+        "status": "confirmed",
+        "related": [
+          "tier-four",
+          "bandit-mines",
+          "western-coast",
+          "material-tiers"
+        ],
+        "record": [
+          "crafting-materials"
+        ]
       },
       {
         "id": "processing",
@@ -6176,20 +6322,38 @@
         "updated": "live0629c"
       },
       {
-        "id": "skill-trees",
-        "title": "Weapon skill trees",
-        "hook": "Will two sword users ever fight differently?",
-        "summary": "Individual skill trees per weapon are planned. Today each weapon level unlocks one fixed skill.",
+        "id": "new-combat",
+        "title": "The new combat",
+        "hook": "What changes when the new combat arrives?",
+        "summary": "A reworked combat is announced: a global cooldown, flank and back hits, a stamina guard, telegraphed area skills and fixed skill sets per weapon.",
         "points": [
-          "At weapon level 1 you only have the basic attack; each level unlocks one skill.",
-          "The weapon's tier also limits how many skills unlock.",
-          "Dual-resource loadouts using both Fervor and Lumen are planned too."
+          "A global cooldown of 1 second after a skill, and a short hit-stop on impact.",
+          "Hits to the flank or the back do more damage. The guard covers your front and uses stamina.",
+          "Area skills show on the ground before they land, and stuns used again and again on the same target get shorter.",
+          "Weapons can only be swapped out of combat, and skills are locked for a moment after a swap.",
+          "Two-handed weapons have 6 skills. A one-handed sword has 3, and the off hand 3 more.",
+          "The shield's skills are Shield Bash, Shield Charge and Taunt. Shield Wall and Iron Vigil are gone."
+        ],
+        "numbers": [
+          [
+            "Global cooldown",
+            "1 s"
+          ],
+          [
+            "Two-handed skills",
+            "6"
+          ],
+          [
+            "One-handed + off hand",
+            "3 + 3"
+          ]
         ],
         "status": "confirmed",
         "related": [
-          "weapon-levels",
-          "tier-unlocks",
-          "weapon-classes"
+          "weapon-classes",
+          "block-guard",
+          "sword-shield",
+          "tier-unlocks"
         ],
         "record": [
           "combat"
@@ -6310,6 +6474,7 @@
         { "type": "note", "status": "info", "text": "Source: the demo cheatsheet handed to players. It isn't dated and likely predates action.20: it places the skeleton guards at the watchtowers, which action.20 rebuilt as four strongholds — updated to strongholds here." },
         { "type": "p", "status": "live068", "text": "New characters start in a Castaway tunic and shorts, given once when you pick your starting village. A first weapon can be made by hand: a Wooden Training Sword or Longsword (Woodworking 1) from sticks and a scrap of cloth (see Crafting → Tier 0 & quality caps)." },
         { "type": "p", "status": "live1127", "text": "New characters start with 2 Marks, and a batch at a Crown workshop costs 40 Grains (0.6.18 divided all prices and rewards by 10). Six footpads hang around each starting village: ragged clothes, a sword, no shield. They're just right for a wooden sword, and they pay in coins." },
+        { "type": "p", "status": "confirmed", "text": "From the next playtest, new characters land at the port of Portus Occidens on the new map of the western coast, instead of in the three starting villages (see World Geography → The next playtest)." },
         { "type": "p", "status": "live0619", "text": "New characters start with a Makeshift Torch in their bag (see Crafting → Makeshift Torch)." },
         { "type": "p", "status": "live0619h", "text": "During the playtest from 28 Nov, combat, crafting and gathering gave 5× XP, and monsters and the Crown board paid 5× the coins (see Development & Testing → Playtest boosts). The playtest is over." },
         { "type": "p", "status": "live0627", "text": "The game opens on a start screen with one PLAY button, with Graphics, Sound and Controls at hand; PLAY shows your characters. You sign in through Steam only, and your first sign-in without a game account creates one (see Development & Testing → Updates & sign-in)." }
@@ -6684,13 +6849,25 @@
           "Hawk's Descent leaps about 3 m high instead of about 9 m.",
           "Clicking to attack no longer cancels a queued skill: a skill pressed during a swing goes off before your next basic attack."
         ] },
+        { "type": "h", "text": "The new combat (announced)" },
+        { "type": "list", "status": "confirmed", "items": [
+          "A global cooldown of 1 second after a skill.",
+          "Hits to the flank or the back do more damage.",
+          "The guard covers your front and uses stamina.",
+          "Area skills show on the ground before they land.",
+          "A short hit-stop on impact.",
+          "Weapons can only be swapped out of combat, and skills are locked for a moment after a swap.",
+          "Stuns used again and again on the same target get shorter.",
+          "Two-handed weapons have 6 skills. A one-handed sword has 3, and the off hand 3 more.",
+          "The shield's skills are Shield Bash, Shield Charge and Taunt. Shield Wall and Iron Vigil are gone."
+        ] },
+        { "type": "note", "status": "info", "text": "The new combat has its own announcement; the details may still change before it ships." },
         { "type": "h", "text": "General design notes" },
         { "type": "list", "items": [
           { "text": "Weapon-based leveling: each weapon has its own level/XP, including the offhand (a shield levels separately from the main-hand weapon).", "status": "live19" },
           { "text": "No classes — the weapon in your hand is your class: sword & shield = tank, two-hander = damage, staff = healer, bow = ranged. At weapon level 1 you only have the basic attack; each level unlocks one skill (K shows skills and weapon levels). Since 0.6.8 the weapon's tier also limits how many skills it unlocks (see above)." },
           { "text": "Heavy armour protects more but slows you down. The weapon tooltip shows Attack Speed." },
           { "text": "Dying leaves your body where you fell: a staff user can resurrect you, otherwise you respawn at the graveyard." },
-          { "text": "Individual skill trees per weapon are planned.", "status": "confirmed" },
           { "text": "Resources: Fervor (rage, physical weapons) and Lumen (mana, magic weapons) — only the relevant bar shows depending on equipped weapon; dual-resource loadouts are planned. Guard and Stamina also exist; Stamina is hidden by default." },
           { "text": "Resource cost tuning: Lumen ability costs +25% (Mending 19, Renewal 25, Blessing 31, Resurrect 63, Combat Res 100); Fervor generation −40% (further reduced again in action.19).", "status": "live17" },
           { "text": "Action bar: 12 skill slots (1 to 9, 0, minus, equals) plus extra consumable/item slots." },
@@ -7129,6 +7306,7 @@
         ] },
         { "type": "h", "text": "Coins from mobs (0.6.10)" },
         { "type": "p", "status": "live0610", "text": "Coins from mobs depend on their tier. Bandits give less than before, and the Forgotten give more." },
+        { "type": "p", "status": "confirmed", "text": "From the next playtest, bandit mines hold loot chests that open when the bandit leader falls (see Dungeons & Raids → Bandit mines & loot chests)." },
         { "type": "h", "text": "Grains, Marks & Crowns (0.6.18)" },
         { "type": "list", "status": "live1127", "items": [
           "The coins are Grains, Marks and Crowns: 100 Grains make a Mark, 100 Marks a Crown. Amounts are written like “1c 20m 5g”.",
@@ -7262,7 +7440,7 @@
       "blocks": [
         { "type": "p", "status": "live17", "text": "Crafting, gathering, hunting, and skinning are all in and playable. Four tiers of materials — Tier 3 weapons deal x2.05 of Tier 1 damage, Tier 4 weapons deal x2.9 of Tier 1 damage." },
         { "type": "h", "text": "Blight biomes & Tier 4 resources" },
-        { "type": "table", "caption": "Three blighted biomes on the current map", "headers": ["Biome", "Location", "Yields"], "rows": [
+        { "type": "table", "caption": "Three blighted biomes on today's map (until the next playtest)", "headers": ["Biome", "Location", "Yields"], "rows": [
           ["Blight Forest", "Near Heartland", "Ancient Wood"],
           ["Blight Plains", "Near Ashvale", "Blight Fibre"],
           ["Blight Hills", "North (patrolled by the Forgotten)", "Mithral"],
@@ -7273,7 +7451,17 @@
           "Tier 4 resources grow only in these three biomes — the plain “Blight” decoration around the Forgotten's sites elsewhere (the old watchtowers, now the strongholds) doesn't count.",
           "Blighted wildlife (Blight Forest & Blight Plains): wolves, stags, and does — noticeably stronger, with changed skin (grey, blotched, no fur, darker/more sinister-looking); stags fight with their antlers and charge. Skinning blighted animals yields Blight Hide (T3).",
           "Tier 2 workshops process the four T4 resources (Mithral, Ancient Wood, Blight Fibre, Beast Hide) and require the region to be level 2.",
-          "Holding an Obelisk near a Blight biome gives a House a unique material advantage."
+          "Holding an Obelisk near a Blight biome gives a House a unique material advantage. At the next playtest top-tier resources are tied to regions instead (see Resources at the next playtest below)."
+        ] },
+        { "type": "h", "text": "Resources at the next playtest" },
+        { "type": "list", "status": "confirmed", "items": [
+          "Tier 1 and tier 2 materials are easy to find, and tier 3 only in a few places.",
+          "Each tier 4 material grows in one place only: on the Blight, in a region with an Obelisk, under guard.",
+          "It grows back slowly, and a crowd doesn't speed it up.",
+          "Mithril comes only from the Deep Mine.",
+          "Most ore lies in caves and mines, and some mines are held by bandits (see Dungeons & Raids → Bandit mines & loot chests).",
+          "Trees give 2 or 3 logs instead of one.",
+          "Flowers for herbs grow on wild meadows, not on the Blight."
         ] },
         { "type": "h", "text": "Tools & gathering" },
         { "type": "list", "items": [
@@ -8023,10 +8211,32 @@
     {
       "id": "world-geography",
       "title": "World Geography",
-      "dek": "Valdris, current playable slice: 5 km².",
+      "dek": "Valdris: today's 5 km² slice, and the western coast that replaces it at the next playtest.",
       "status": "live17",
       "blocks": [
-        { "type": "table", "caption": "The five regions", "headers": ["Region", "Notes"], "rows": [
+        { "type": "h", "text": "The next playtest: the western coast" },
+        { "type": "p", "status": "confirmed", "text": "The whole map changes. The next playtest is on a new map: the western coast of Valdris around the port of Portus Occidens, about 5 by 5 km. The old map goes away completely: its five regions, three starting villages, strongholds, bandit castles and the Old Mine." },
+        { "type": "table", "caption": "The eight regions of the western coast", "headers": ["Region", "Notes"], "rows": [
+          ["Headland", "Has its own Obelisk"],
+          ["Lagoon", "Has its own Obelisk"],
+          ["Terraces", "Has its own Obelisk"],
+          ["Lowvale", "Has its own Obelisk"],
+          ["Karst Hills", "Has its own Obelisk"],
+          ["Ironwood", "Has its own Obelisk"],
+          ["Highmoor", "Has its own Obelisk — on the old map Highmoor was a starting village"],
+          ["Forge Plateau", "Has its own Obelisk"]
+        ] },
+        { "type": "h", "text": "Portus Occidens" },
+        { "type": "list", "status": "confirmed", "items": [
+          "New characters land at the port.",
+          "The port is neutral: the Houses agreed to leave it alone.",
+          "Its Crown Obelisk can't be claimed, and nothing drops when you die there."
+        ] },
+        { "type": "h", "text": "The wild lands" },
+        { "type": "p", "status": "confirmed", "text": "Around the coast lie wild lands that nobody can claim: the great forest of Silva Densa Borealis, the Western Marshes, and Montes Ferrei, the biggest mountains of Valdris." },
+        { "type": "note", "status": "info", "text": "Source: the dev team's corrections (11 Dec), to be checked against the next playtest's patch notes. Everything below describes today's map, which stays until that playtest." },
+        { "type": "h", "text": "Today's map (until the next playtest)" },
+        { "type": "table", "caption": "The five regions (old map)", "headers": ["Region", "Notes"], "rows": [
           ["Northreach", "Has its own Obelisk"],
           ["Heartland", "Has its own Obelisk — near Blight Forest"],
           ["Southmere", "Has its own Obelisk"],
@@ -8186,6 +8396,7 @@
       "blocks": [
         { "type": "h", "text": "The Old Mine" },
         { "type": "p", "status": "live1127", "text": "The dungeon under the Abandoned Chapel is closed for now: the portal is there but doesn't take you anywhere. What follows is its history." },
+        { "type": "p", "status": "confirmed", "text": "The Old Mine goes away with the old map at the next playtest (see World Geography → The next playtest)." },
         { "type": "p", "status": "live042", "text": "The Old Mine, a dungeon built by Lucyphere: a chapel, mine tunnels, a labyrinth and a great hall. It replaced the previous dungeon and its boss in 0.4.2, and you enter through the same portal as before. For now it's empty — no enemies, boss or chests; it's there to explore." },
         { "type": "p", "status": "live050", "text": "Rebuilt in 0.5.0: beams, pillars and planks in the first part, tunnel supports, a bandit chamber lit by torches, and patched holes. The entrance is now an abandoned chapel by the forest road (“Abandoned Chapel” on the map) with no trees growing inside, and the portal in the passage behind the statue has a visible swirl. Leaving the dungeon puts you in the middle of the nave, facing the way out." },
         { "type": "p", "status": "live053", "text": "The chapel with the dungeon entrance sits 1.8 m lower in the ground. Coming back from the dungeon puts you in the same spot as before." },
@@ -8194,6 +8405,13 @@
         { "type": "p", "status": "live067", "text": "The dungeon can only be entered solo or in a regular party. Warbands are refused — raids for large groups come later." },
         { "type": "p", "status": "live069", "text": "Interior fixes: more rocks, none floating or sunk into the floor, and the gaps in the boss room are filled. Entering through the chapel portal and coming back work as before. The bandit camp in front of the chapel now has 6 bandits (see World Geography → Bandit camps)." },
         { "type": "note", "status": "info", "text": "The 0.5.0 notes give dungeon bosses a health bar but don't say whether The Old Mine has enemies or a boss yet — “empty” is as of 0.4.2. The 0.6.9 notes say there are still no monsters or chests inside." },
+        { "type": "h", "text": "Bandit mines & loot chests (next playtest)" },
+        { "type": "list", "status": "confirmed", "items": [
+          "Some mines are held by bandits. In a bandit mine a chest opens when the bandit leader falls.",
+          "Searching it takes a few seconds on your knees. Only one player can search at a time, and moving or getting hit stops it.",
+          "The loot goes straight into the searcher's backpack.",
+          "Valuable items go to a Need / Greed / Pass roll for the group."
+        ] },
         { "type": "h", "text": "Instanced" },
         { "type": "list", "items": [
           { "text": "5-man dungeons — closed instances.", "status": "confirmed" },
