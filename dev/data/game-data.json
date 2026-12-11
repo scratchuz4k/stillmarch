@@ -472,7 +472,6 @@
             "title": "Houses",
             "concepts": [
               "what-is-a-house",
-              "house-archetypes",
               "house-crest",
               "house-window",
               "prestige"
@@ -3610,8 +3609,7 @@
           "mints",
           "bank-licensing",
           "crown-bank",
-          "taxes-fees",
-          "house-archetypes"
+          "taxes-fees"
         ],
         "record": [
           "economy-banking",
@@ -3626,7 +3624,7 @@
         "points": [
           "In the game, a House bank has branches only in the regions its House rules.",
           "No bank is globally guaranteed by design, so reach is won region by region.",
-          "Religious Houses (churches) would use the same licensing.",
+          "Religion could use the same licensing.",
           "Half of each bank fee goes to the treasury of the region where the branch stands, and half is burned."
         ],
         "status": "idea",
@@ -3634,7 +3632,6 @@
         "related": [
           "house-banks",
           "taxes-fees",
-          "house-archetypes",
           "mints"
         ],
         "record": [
@@ -3650,20 +3647,19 @@
         "points": [
           "War would trigger it: once your House was the bank House's enemy, your account at that bank would freeze.",
           "Other banks could freeze your assets too, so a third party could put financial pressure on someone else's war.",
-          "It would make a Banking House powerful: able to fund or cut off anyone."
+          "It would make a House that runs a bank powerful: able to fund or cut off anyone."
         ],
         "status": "idea",
         "since": "live17",
         "related": [
           "house-banks",
           "declaring-war",
-          "house-archetypes",
           "diplomacy"
         ],
         "record": [
           "economy-banking"
         ],
-        "updated": "live0629c"
+        "updated": "livecoast"
       },
       {
         "id": "taxes-fees",
@@ -3751,31 +3747,31 @@
       },
       {
         "id": "mercenary-contracts",
-        "title": "Mercenary contracts",
+        "title": "Contracts",
         "hook": "How do you hire a sword you can't fully trust?",
-        "summary": "Planned: a mercenary House can be hired for a fee. The game doesn't check whether the job got done: the mercenaries mark it complete themselves.",
+        "summary": "Contracts are planned: a House can be hired for a fee. The game doesn't check whether the job got done: the hired House marks it complete itself.",
         "points": [
-          "The hirer signs and pays; the mercenary House marks the job “completed” by hand to release the payment.",
-          "There's no automated check that the job succeeded.",
-          "Mercenary Houses keep barracks and can sell their blades to both sides of a war."
+          "The hirer signs and pays; the hired House marks the job “completed” by hand to release the payment.",
+          "There's no automated check that the job succeeded."
         ],
         "status": "confirmed",
         "related": [
-          "house-archetypes"
+          "what-is-a-house",
+          "house-banks"
         ],
         "record": [
           "economy-banking",
           "houses-politics"
         ],
-        "updated": "live0629c"
+        "updated": "livecoast"
       },
       {
         "id": "what-is-a-house",
         "title": "What a House is",
-        "hook": "Why can't you pick your guild's type when you found it?",
-        "summary": "A House is Stillmarch's guild: part family, part company. It has no preset type. What it is comes from what its members actually do, week after week.",
+        "hook": "What is a House, and what can it grow into?",
+        "summary": "A House is Stillmarch's guild: part family, part company. There's no guild type to pick when you found one.",
         "points": [
-          "There's no guild type to tick at creation. Specialisation is dynamic: stop running the banks and you stop being a banking House.",
+          "What Houses can specialise in is still being worked out. Banks, contracts and religion are planned.",
           "A House rules regions, but the Obelisk isn't the House. Anyone can become a citizen of a region, and plots don't have to be House-owned.",
           "Its members show the House name in gold over their heads.",
           "A House master can declare war on another House over one of its regions, one war at a time.",
@@ -3783,9 +3779,8 @@
         ],
         "status": "live0617",
         "since": "live17",
-        "updated": "live0617",
+        "updated": "livecoast",
         "related": [
-          "house-archetypes",
           "house-window",
           "prestige",
           "obelisks",
@@ -3794,31 +3789,6 @@
         "record": [
           "houses-politics"
         ]
-      },
-      {
-        "id": "house-archetypes",
-        "title": "House archetypes",
-        "hook": "Can a House be a bank, a church or a band of robbers?",
-        "summary": "Houses fall into archetypes by what they do, not by what they chose: feudal lords, bankers, traders, priests, mercenaries and bandits.",
-        "points": [
-          "Feudal House: holds Obelisks, walls and a castle, and lives off land and taxes.",
-          "Banking House: runs a House bank that anyone can use, in every region the House rules.",
-          "Trading House: runs trade routes along the roads. Religious House (planned): builds a temple and runs its own faith and followers.",
-          "Mercenary House (planned): keeps barracks and sells its blades to whoever pays, even both sides of one war.",
-          "Bandits: live off robbery on the roads, flying a bandit's flag."
-        ],
-        "tip": "Archetypes aren't locked in: if your House changes what it does, it changes what it is.",
-        "status": "confirmed",
-        "related": [
-          "what-is-a-house",
-          "house-banks",
-          "mercenary-contracts",
-          "bank-licensing"
-        ],
-        "record": [
-          "houses-politics"
-        ],
-        "updated": "live0629c"
       },
       {
         "id": "house-crest",
@@ -6044,18 +6014,10 @@
     {
       "id": "houses-politics",
       "title": "Houses, Baronies & Kingdoms",
-      "dek": "The guild unit is a House — part family, part company, with no preset class.",
+      "dek": "The guild unit is a House — part family, part company.",
       "status": "confirmed",
       "blocks": [
-        { "type": "p", "status": "confirmed", "text": "There's no pre-selected “guild type.” What a House is comes from what its members actually do week to week, not a checkbox at creation. Specialization is dynamic — stop running the banks and you stop being a banking House." },
-        { "type": "table", "caption": "House archetypes (emergent, not chosen)", "headers": ["Type", "What it does"], "rows": [
-          ["Feudal House", "Holds Obelisks, walls, and a castle; lives off land and taxes."],
-          ["Banking House", "Runs a House bank that anyone can use, in every region the House rules."],
-          ["Trading House", "Runs trade routes along the roads."],
-          ["Religious House", "Planned: builds a temple, runs its own faith and followers."],
-          ["Mercenary House", "Planned: keeps barracks, sells its blades to whichever side pays — can work both sides of a war."],
-          ["Bandit", "Lives off robbery on the roads, flying a bandit's flag."]
-        ] },
+        { "type": "p", "status": "confirmed", "text": "There's no guild type to pick when you found a House. What Houses can specialise in is still being worked out: banks, contracts and religion are planned." },
         { "type": "h", "text": "Scaling structure" },
         { "type": "list", "items": [
           "A House holding 3 regions becomes a barony. The title comes by itself.",
@@ -6624,7 +6586,7 @@
         ] },
         { "type": "list", "items": [
           { "text": "Idea: a region owner could license another House's bank to operate there too. Enough licences and a single House's bank would become, in practice, a global bank, even though no bank is globally guaranteed by design. It isn't in the game.", "status": "idea" },
-          { "text": "Idea: the same licensing for religious Houses (churches).", "status": "idea" }
+          { "text": "Idea: the same licensing for religion.", "status": "idea" }
         ] },
         { "type": "h", "text": "Using an account" },
         { "type": "list", "status": "live17", "items": [
@@ -6642,7 +6604,7 @@
           { "text": "The House master sets the House's fees. Half of each fee goes to the treasury of the region where the branch stands, and half is burned. The Castellan's ledger shows both.", "status": "live0623" },
           { "text": "The Crown bank is a last resort for orphaned accounts (no House to claim them), taking a 40% cut.", "status": "live17" }
         ] },
-        { "type": "note", "status": "confirmed", "text": "Planned — mercenary contracts: a mercenary House can be hired for a fee, with no automated success verification; the hirer signs and pays, the mercenary House manually marks the job “completed” to release payment." },
+        { "type": "note", "status": "confirmed", "text": "Planned — contracts: a House can be hired for a fee, with no automated success verification; the hirer signs and pays, and the hired House marks the job “completed” to release payment." },
         { "type": "h", "text": "Region upkeep: requisitions" },
         { "type": "list", "status": "live17", "items": [
           "Every week, a region posts requisitions on its board, paid for out of the region's treasury.",
@@ -7533,8 +7495,7 @@
         { "type": "h", "text": "Planned" },
         { "type": "olist", "status": "confirmed", "items": [
           "Kingdoms under an elected king.",
-          "Houses that live from a bank, a temple or mercenary contracts instead of land.",
-          "Religions founded by players.",
+          "Banks, contracts and religion for Houses.",
           "Instanced dungeons and raids.",
           "Trade treaties between Houses.",
           "Combat that keeps changing with players' feedback."
