@@ -406,7 +406,6 @@
     var rank = g.ranks[rankIdx];
 
     var head = el('div', { class: 'section-head' }, [
-      el('div', { class: 'section-head__eyebrow', text: 'The Codex' }),
       el('h1', { text: g.title }),
       el('p', { class: 'section-head__dek', text: g.dek })
     ]);
@@ -496,7 +495,6 @@
     content.appendChild(crumbs([{ label: 'Codex', route: 'codex' }, { label: 'Index' }]));
     var total = codex.order.length;
     content.appendChild(el('div', { class: 'section-head' }, [
-      el('div', { class: 'section-head__eyebrow', text: 'The Codex' }),
       el('h1', { text: 'Every concept' }),
       el('p', { class: 'section-head__dek', text: total + ' concepts in ' + codex.realms.length + ' realms, ' + readCount() + ' lit. Filled diamonds are pages you have read.' })
     ]));
@@ -659,14 +657,17 @@
     return reader;
   }
 
+  // Realm number and Obelisk level ride with the progress line, under the title.
+  function realmLitLine(realm, level, lit, total) {
+    return 'Realm ' + realm.numeral + ' · Obelisk ' + LEVEL_NAMES[level].toLowerCase() + ' · ' + lit + ' of ' + total + ' pages lit';
+  }
+
   function refreshRealmHead(content, realm) {
     var lit = readCount(realm.conceptIds), total = realm.conceptIds.length, level = realmLevel(realm);
     var art = $('.codex-realm-head__art', content);
     if (art) art.innerHTML = obeliskSVG(level, realm);
-    var eyebrow = $('.codex-realm-head .section-head__eyebrow', content);
-    if (eyebrow) eyebrow.textContent = 'Realm ' + realm.numeral + ' · Obelisk ' + LEVEL_NAMES[level].toLowerCase();
     var litEl = $('.codex-realm-head__lit', content);
-    if (litEl) litEl.textContent = lit + ' of ' + total + ' pages lit';
+    if (litEl) litEl.textContent = realmLitLine(realm, level, lit, total);
     var bar = $('.codex-realm-head__meter .codex-progress', content);
     if (bar) bar.replaceWith(progressBar(lit, total));
     // The fragment only changes when the last page is lit: redraw the page then.
@@ -694,11 +695,10 @@
     content.appendChild(el('div', { class: 'codex-realm-head' + (realm.tone ? ' codex-realm--' + realm.tone : '') }, [
       el('div', { class: 'codex-realm-head__art', html: obeliskSVG(level, realm) }),
       el('div', { class: 'section-head codex-realm-head__text' }, [
-        el('div', { class: 'section-head__eyebrow', text: 'Realm ' + realm.numeral + ' · Obelisk ' + LEVEL_NAMES[level].toLowerCase() }),
         el('h1', { text: realm.title }),
         el('p', { class: 'section-head__dek', text: realm.dek }),
         el('div', { class: 'codex-realm-head__meter' }, [
-          el('span', { class: 'codex-realm-head__lit', text: lit + ' of ' + total + ' pages lit' }),
+          el('span', { class: 'codex-realm-head__lit', text: realmLitLine(realm, level, lit, total) }),
           progressBar(lit, total)
         ])
       ])
